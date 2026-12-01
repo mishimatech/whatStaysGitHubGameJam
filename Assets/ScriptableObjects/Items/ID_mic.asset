@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dff0a19b83d30aa408bf133eab147efb, type: 3}
+  m_Name: ID_mic
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: mic
+  displayName: Mic
+  owner: 3
+  tags: 2
+  roomId: 
+  isHero: 1
+  takeCost: 1
+  sellValue: 0
+  narration: {fileID: 0}
+  subtitle: He sang into this with me more than we  ever sang into a crowd.
+  scribbledNote: 
+  leaveBehindLine: 
+  sellLine: 
+  endingCaption: 'recorded so many songs with this '
+  prefab: {fileID: 0}

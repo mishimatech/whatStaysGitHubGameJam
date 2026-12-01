@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72b622d82675d0f4fa3bb467f2ec493e, type: 3}
+  m_Name: EpilogueTexts
+  m_EditorClassIdentifier: Assembly-CSharp::EpilogueTexts
+  heldOnToPast: Most of what you took was theirs. The house will be gone by spring.
+    Somewhere in a new place, a drawer will smell like it.
+  wishedFamilyTogether: You packed more for the two who left than for yourself. You
+    will call them tonight. Or tomorrow. The boxes can wait.
+  movingOn: Mostly practical things, mostly yours. The road ahead is lighter than
+    you expected, and a little too quiet.
+  mixed: A bit of everyone, in the back seat. It will have to be enough to hold the
+    place together.
+  empty: You left with empty hands. The house kept all of it, and it will not be
+    there much longer.

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dff0a19b83d30aa408bf133eab147efb, type: 3}
+  m_Name: ID_dadwatch
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: dadwatch
+  displayName: Dadwatch
+  owner: 2
+  tags: 17
+  roomId: 
+  isHero: 1
+  takeCost: 1
+  sellValue: 0
+  narration: {fileID: 0}
+  subtitle: He never wore it to the office. Said it was for good days.
+  scribbledNote: Engraved on the back, too small to read anymore
+  leaveBehindLine: 
+  sellLine: It kept good time. Someone else can keep it keeping time.
+  endingCaption: dad's watch, for good days
+  prefab: {fileID: 0}

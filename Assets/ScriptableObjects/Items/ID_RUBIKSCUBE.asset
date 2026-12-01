@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dff0a19b83d30aa408bf133eab147efb, type: 3}
+  m_Name: ID_RUBIKSCUBE
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: RUBIKSCUBE
+  displayName: Rubikscube
+  owner: 4
+  tags: 2
+  roomId: 
+  isHero: 1
+  takeCost: 1
+  sellValue: 0
+  narration: {fileID: 0}
+  subtitle: Never solved. Not once. I used to just turn it to feel like I was doing
+    something.
+  scribbledNote: 
+  leaveBehindLine: 
+  sellLine: 
+  endingCaption: the cube I never solved, guess my sister was the only genius in
+    the family
+  prefab: {fileID: 0}

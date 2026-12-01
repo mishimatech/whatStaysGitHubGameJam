@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &958419411898427094
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6089378689101159929}
+  - component: {fileID: 5221944873465078077}
+  m_Layer: 0
+  m_Name: SceneLoader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6089378689101159929
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958419411898427094}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5221944873465078077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958419411898427094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea1037d5357013341a88d6a5bd21858a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+  frames:
+  - {fileID: 101586006, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -1451100231, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 846730128, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -262461000, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 1781587335, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 2055257498, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -1715966980, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 1949586551, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 1638561126, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 1678806347, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 2101435765, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -455727225, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -1617516150, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: 1893149700, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  - {fileID: -1880863375, guid: 9e09d0919b3b6e24f9ab8cd48713fe0c, type: 3}
+  framesPerSecond: 12
+  animationSize: {x: 96, y: 96}
+  margin: {x: 60, y: 60}
+  animationPrefab: {fileID: 0}
+  fadeOutTime: 0.6
+  minLoadTime: 2.5
+  settleTime: 0.6
+  fadeInTime: 1
+  fadeAudio: 1
